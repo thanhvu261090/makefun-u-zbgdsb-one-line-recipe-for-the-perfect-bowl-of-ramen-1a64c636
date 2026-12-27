@@ -6,6 +6,13 @@
 
 Entry for the make.fun bounty `u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636`: a single cookable line covering broth, noodle timing, seasoning, toppings, and one memorable trick.
 
+## Finisher note
+
+The bowl is built backwards from the last spoonful: an 8-hour broth
+for depth, 90-second noodles so they stay springy, and garlic-whipped
+chicken fat whisked in last so the aroma lands fresh instead of
+cooking off.
+
 ## Run
 
 ```bash

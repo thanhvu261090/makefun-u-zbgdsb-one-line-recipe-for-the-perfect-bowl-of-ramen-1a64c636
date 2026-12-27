@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""One-line ramen recipe entry for make.fun bounty u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636."""
+"""One-line ramen recipe entry for make.fun bounty u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636.
+
+Finisher note: the bowl is built backwards from the last spoonful —
+an 8-hour broth for depth, 90-second noodles so they stay springy,
+and garlic-whipped chicken fat whisked in last so the aroma lands
+fresh instead of cooking off. Entry line unchanged.
+"""
 
 import os
 
